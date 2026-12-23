@@ -15,7 +15,7 @@ the suite already covers. With v3 installed (or v4 missing entirely) the
 
 Run against a v4 venv::
 
-    uv venv --python 3.11 .venv-v4
+    uv venv --python 3.12 .venv-v4
     uv pip install --python .venv-v4/bin/python -e ".[dev]" "langfuse>=4.0.0,<5.0.0"
     LANGFUSE_PUBLIC_KEY=... LANGFUSE_SECRET_KEY=... \
         .venv-v4/bin/python -m pytest tests/test_v4_smoke.py -m integration -v -s

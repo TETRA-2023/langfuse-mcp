@@ -100,7 +100,7 @@ def test_main_module_importable():
 def test_python_version():
     """Test that Python version is compatible."""
     # This test verifies we're running on a compatible Python version
-    # (our package requires Python 3.10+)
+    # (our package requires Python 3.12+)
     python_version = sys.version_info
     assert python_version.major == 3
-    assert python_version.minor >= 10, f"Python version {python_version.major}.{python_version.minor} is not supported"
+    assert python_version.minor >= 12, f"Python version {python_version.major}.{python_version.minor} is not supported"

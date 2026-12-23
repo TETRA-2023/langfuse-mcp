@@ -9,7 +9,7 @@ name = "langfuse-mcp"
 # /health reports it (importlib.metadata). Taiga #2870.
 version = "0.0.0"
 description = "MCP server for Langfuse — query traces, observations, sessions, scores, exceptions, prompts, datasets, and annotation queues over the Model Context Protocol."
-requires-python = ">=3.10"
+requires-python = ">=3.12"
 authors = [{ name = "TETRA" }]
 license = { text = "MIT" }
 readme = "README.md"
@@ -20,8 +20,6 @@ classifiers = [
     "License :: OSI Approved :: MIT License",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3 :: Only",
-    "Programming Language :: Python :: 3.10",
-    "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
 ]
 dependencies = [
