@@ -8,14 +8,14 @@ WORKDIR /app
 # Copy dependency files first for layer caching
 COPY pyproject.toml uv.lock ./
 
-# Install dependencies only (reproducible from lockfile)
-RUN uv sync --frozen --no-install-project
+# Install runtime dependencies only (reproducible from lockfile, no dev group)
+RUN uv sync --frozen --no-dev --no-install-project
 
 # Copy application source
 COPY langfuse_mcp/ langfuse_mcp/
 
 # Install the project itself (non-editable) so uv run doesn't need to write at runtime
-RUN uv sync --frozen --no-editable
+RUN uv sync --frozen --no-dev --no-editable
 
 ENV UV_CACHE_DIR=/tmp/uv-cache \
     PYTHONUNBUFFERED=1 \
